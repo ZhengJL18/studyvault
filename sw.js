@@ -1,4 +1,4 @@
-const CACHE = 'studyvault-shell-1847b79756';
+const CACHE = 'studyvault-shell-1a2f4502ef';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', (event) => {
