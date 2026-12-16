@@ -1,0 +1,18 @@
+{
+  "name": "StudyVault 练习本",
+  "short_name": "StudyVault",
+  "description": "Local-first interactive handwriting & problem-solving workbench powered by Chrome File System Access API.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#f2f0ea",
+  "theme_color": "#f2f0ea",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
